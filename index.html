@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saladify — Fresh Salads, Delivered Daily</title>
+  <meta name="description" content="Saladify crafts vibrant, nutrient-rich salads from handpicked organic produce. Pick your favorites, get them delivered, enjoy anytime." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 21c-1-6 0-13 6-16 4.5-2.2 9-2 10-2 .3 1 .5 5.5-1.7 10C16.3 19 10 20 5 21Zm0 0c2-5.5 5.5-9.5 10-12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z" fill="currentColor"/></symbol>
+      <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 22c4.4 0 7-2.8 7-6.6 0-3.2-2-5.3-3.6-7C13.9 6.8 13 5 13 2c-3.5 2-5.2 4.6-5.5 7-.2 1.4.1 2.6.5 3.6-.9-.2-1.7-.8-2.2-1.9C4.6 12.2 4 13.8 4 15.4 4 19.2 7.6 22 12 22Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+      <symbol id="i-truck" viewBox="0 0 24 24"><path d="M1.5 6h13v11h-13zM14.5 10h4.2l2.8 3.4V17h-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="6" cy="17.5" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="17.5" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5.5 5.5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m0 0-6-6m6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l1.5 5L8 9.5c1 2.5 3 4.5 6.5 6l1.5-2.5 5 1.5v4c0 1-1 2-2 2C10 20 4 14 3 5c0-1 1-2 2-2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3.5 7 8.5 6 8.5-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.5S5 14.9 5 9.8A7 7 0 0 1 19 9.8c0 5.1-7 11.7-7 11.7Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.8" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+      <symbol id="i-bag" viewBox="0 0 24 24"><path d="M4.5 8h15l-1 12.5h-13L4.5 8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 10.5V6.5a3.5 3.5 0 0 1 7 0v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+      <symbol id="i-bowl" viewBox="0 0 24 24"><path d="M3 11.5h18c0 4-2.5 7-6 8.2l-.5 1.8h-5L9 19.7c-3.5-1.2-6-4.2-6-8.2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M7 11.5c0-3 1.5-5 3-6M12 11.5c0-4 2-6.5 4.5-7.5M16.5 11.5c.5-2 1.7-3.2 3.5-3.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+      <symbol id="i-seedling" viewBox="0 0 24 24"><path d="M12 21v-8m0 0C12 8 9 5.5 4 5.5c0 5 3 7.5 8 7.5Zm0-2c0-3.5 2.5-6 7-6 0 4.5-2.5 6.5-7 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-shake" viewBox="0 0 24 24"><path d="M8 7.5h8l-1 13H9l-1-13ZM9 4.5h6v3H9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 9 2.5 8M20 9l1.5-1M4.5 13H2.5M21.5 13h-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor"/></symbol>
+      <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 21v-7h2.5l.5-3H14V9.2c0-.9.3-1.7 1.8-1.7H17V4.8c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2V11H8v3h2.5v7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+      <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M14.5 3v10.8a3.9 3.9 0 1 1-3.4-3.9M14.5 3c.4 2.6 2 4.2 4.8 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    </defs>
+  </svg>
+
+  <div class="topbar" id="topbar">
+    <p><svg class="ic"><use href="#i-truck"/></svg> Free delivery on orders over $35 <span class="topbar-dot">·</span> Mon–Sat, 8:00–20:00</p>
+  </div>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner container">
+      <a href="#home" class="brand" aria-label="Saladify home">
+        <span class="brand-mark"><svg class="ic"><use href="#i-leaf"/></svg></span>
+        <span class="brand-word">Saladify</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#menu" data-spy>Menu</a>
+        <a href="#how" data-spy>How It Works</a>
+        <a href="#farm" data-spy>Our Farm</a>
+        <a href="#reviews" data-spy>Reviews</a>
+        <a href="#journal" data-spy>Journal</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="nav-phone" href="tel:+4565673423"><svg class="ic"><use href="#i-phone"/></svg><span>+456 567 3423</span></a>
+        <button class="btn btn-primary btn-order" id="navOrderBtn" type="button">
+          <svg class="ic"><use href="#i-bag"/></svg> Order Now
+          <span class="cart-count" id="cartCount" hidden>0</span>
+        </button>
+        <button class="nav-burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-links" aria-label="Mobile">
+      <a href="#menu">Menu</a>
+      <a href="#how">How It Works</a>
+      <a href="#farm">Our Farm</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#journal">Journal</a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a href="tel:+4565673423" class="mobile-phone"><svg class="ic"><use href="#i-phone"/></svg> +456 567 3423</a>
+      <button class="btn btn-primary" id="mobileOrderBtn" type="button"><svg class="ic"><use href="#i-bag"/></svg> Order Now</button>
+    </div>
+  </div>
+
+  <main id="home">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-glow hero-glow-a"></div>
+        <div class="hero-glow hero-glow-b"></div>
+        <svg class="hero-leaf hero-leaf-1" data-drift="14"><use href="#i-leaf"/></svg>
+        <svg class="hero-leaf hero-leaf-2" data-drift="22"><use href="#i-leaf"/></svg>
+        <svg class="hero-leaf hero-leaf-3" data-drift="10"><use href="#i-seedling"/></svg>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-chips reveal">
+            <span class="chip chip-green"><svg class="ic"><use href="#i-seedling"/></svg> Fresh Ingredients</span>
+            <span class="chip chip-amber"><svg class="ic"><use href="#i-check"/></svg> 100% Organic</span>
+            <span class="chip chip-tomato"><svg class="ic"><use href="#i-clock"/></svg> Ready to Eat</span>
+          </div>
+          <h1 class="hero-title reveal">Revitalize your routine with <em>fresh greens</em>.</h1>
+          <p class="hero-sub reveal">Enjoy vibrant, nutrient-rich salads that burst with flavor — crafted each morning from handpicked produce, delivered to your door and ready when you are.</p>
+          <div class="hero-ctas reveal">
+            <button class="btn btn-primary btn-lg" id="heroOrderBtn" type="button">Order From Saladify <svg class="ic"><use href="#i-arrow"/></svg></button>
+            <a class="btn btn-ghost btn-lg" href="#menu">Browse The Menu</a>
+          </div>
+          <div class="hero-proof reveal">
+            <div class="proof-stars" aria-label="Rated 4.9 out of 5">
+              <svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg>
+            </div>
+            <p><strong>4.9</strong> from 2,300+ happy eaters</p>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="hero-plate" id="heroPlate">
+            <img src="assets/img/saladify-hero-bowl.webp" alt="Overhead view of a vibrant Saladify bowl with grilled chicken, avocado, tomatoes and greens" width="1200" height="1200" fetchpriority="high" />
+            <svg class="orbit-text" viewBox="0 0 200 200" aria-hidden="true">
+              <defs><path id="orbitPath" d="M100,100 m-92,0 a92,92 0 1,1 184,0 a92,92 0 1,1 -184,0"/></defs>
+              <text><textPath href="#orbitPath">FRESH FROM THE FARM · TOSSED DAILY · FRESH FROM THE FARM · TOSSED DAILY ·</textPath></text>
+            </svg>
+          </div>
+          <div class="float-card float-nutri" data-drift="8">
+            <span class="float-ic float-ic-green"><svg class="ic"><use href="#i-bolt"/></svg></span>
+            <div><strong>34g protein</strong><small>385 kcal · Grilled Chicken</small></div>
+          </div>
+          <div class="float-card float-delivery" data-drift="12">
+            <span class="float-ic float-ic-amber"><svg class="ic"><use href="#i-truck"/></svg></span>
+            <div><strong>Delivered in 30 min</strong><small>Cold-chain, always fresh</small></div>
+          </div>
+          <div class="float-badge" data-drift="6"><svg class="ic"><use href="#i-leaf"/></svg> 100%<br/>Organic</div>
+        </div>
+      </div>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Romaine</span><i>✦</i><span>Avocado</span><i>✦</i><span>Cherry Tomato</span><i>✦</i><span>Kale</span><i>✦</i><span>Quinoa</span><i>✦</i><span>Feta</span><i>✦</i><span>Cucumber</span><i>✦</i><span>Basil</span><i>✦</i><span>Lemon</span><i>✦</i><span>Walnut</span><i>✦</i>
+          <span>Romaine</span><i>✦</i><span>Avocado</span><i>✦</i><span>Cherry Tomato</span><i>✦</i><span>Kale</span><i>✦</i><span>Quinoa</span><i>✦</i><span>Feta</span><i>✦</i><span>Cucumber</span><i>✦</i><span>Basil</span><i>✦</i><span>Lemon</span><i>✦</i><span>Walnut</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><svg class="ic"><use href="#i-bowl"/></svg> Our Menu</span>
+          <h2>Nutrient-rich ingredients for <em>no-effort</em> meals</h2>
+          <p>Fresh ingredients, balanced nutrition, designed for effortless enjoyment. Just take. Shake. Eat. Repeat.</p>
+        </div>
+        <div class="menu-filters reveal" role="tablist" aria-label="Filter menu">
+          <button class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all" type="button">All <span>7</span></button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="chicken" type="button">Chicken <span>4</span></button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="plant" type="button">Plant-Based <span>2</span></button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="wrap" type="button">Wraps <span>1</span></button>
+        </div>
+        <div class="menu-grid" id="menuGrid"></div>
+        <noscript><p class="noscript-note">Enable JavaScript to browse the interactive menu, or call +456 567 3423 to order.</p></noscript>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section how-section" id="how">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><svg class="ic"><use href="#i-shake"/></svg> How It Works</span>
+          <h2>Three steps to a <em>fresher</em> day</h2>
+        </div>
+        <div class="steps">
+          <article class="step reveal">
+            <span class="step-num">01</span>
+            <span class="step-ic step-ic-green"><svg class="ic"><use href="#i-bowl"/></svg></span>
+            <h3>Pick your favorites</h3>
+            <p>Choose from fresh, chef-crafted salads — customized to your taste, your diet, your day.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step-num">02</span>
+            <span class="step-ic step-ic-amber"><svg class="ic"><use href="#i-truck"/></svg></span>
+            <h3>Get it delivered</h3>
+            <p>Packed with care, kept cold-chain fresh, and delivered right to your door in about 30 minutes.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step-num">03</span>
+            <span class="step-ic step-ic-tomato"><svg class="ic"><use href="#i-shake"/></svg></span>
+            <h3>Enjoy anytime</h3>
+            <p>For any meal or snack — just toss in your dressing, shake, and enjoy. That's it.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FARM -->
+    <section class="section farm-section" id="farm">
+      <div class="container farm-grid">
+        <div class="farm-visual reveal">
+          <img src="assets/img/saladify-farm-fresh.webp" alt="Flatlay of farm-fresh organic vegetables and herbs on linen" width="1000" height="1250" loading="lazy" />
+          <div class="farm-stat">
+            <strong>12</strong>
+            <span>local partner farms<br/>within 60 km</span>
+          </div>
+        </div>
+        <div class="farm-copy">
+          <span class="eyebrow reveal"><svg class="ic"><use href="#i-seedling"/></svg> Our Farm</span>
+          <h2 class="reveal">Farm-fresh ingredients for a <em>healthier</em> you</h2>
+          <p class="reveal">From handpicked organic produce to nutrient-packed meals, we make sure every bite is fresh, delicious and wholesome — harvested at dawn, in your bowl by lunch.</p>
+          <ul class="farm-list">
+            <li class="reveal"><span class="tick"><svg class="ic"><use href="#i-check"/></svg></span> Handpicked, certified-organic produce</li>
+            <li class="reveal"><span class="tick"><svg class="ic"><use href="#i-check"/></svg></span> Farm to door in under 24 hours</li>
+            <li class="reveal"><span class="tick"><svg class="ic"><use href="#i-check"/></svg></span> No preservatives, no added sugar</li>
+            <li class="reveal"><span class="tick"><svg class="ic"><use href="#i-check"/></svg></span> Compostable, plastic-free packaging</li>
+          </ul>
+          <div class="farm-metrics reveal">
+            <div><strong data-count="24">0</strong><span>hours farm-to-door</span></div>
+            <div><strong data-count="100">0</strong><span>% organic produce</span></div>
+            <div><strong data-count="40">0</strong><span>+ recipes each season</span></div>
+          </div>
+          <button class="btn btn-primary btn-lg reveal" id="farmOrderBtn" type="button">Order Now <svg class="ic"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><svg class="ic"><use href="#i-star"/></svg> Testimonials</span>
+          <h2>Hear from the <em>community</em></h2>
+        </div>
+        <div class="carousel reveal" id="carousel">
+          <div class="carousel-viewport" id="carouselViewport" aria-live="polite"></div>
+          <div class="carousel-controls">
+            <button class="carousel-btn" id="prevReview" type="button" aria-label="Previous review"><svg class="ic ic-flip"><use href="#i-arrow"/></svg></button>
+            <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Choose review"></div>
+            <button class="carousel-btn" id="nextReview" type="button" aria-label="Next review"><svg class="ic"><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNAL -->
+    <section class="section journal-section" id="journal">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><svg class="ic"><use href="#i-leaf"/></svg> The Journal</span>
+          <h2>The Saladify guide for <em>healthy living</em></h2>
+        </div>
+        <div class="journal-grid" id="journalGrid"></div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container cta-inner reveal">
+        <svg class="cta-leaf cta-leaf-1" aria-hidden="true"><use href="#i-leaf"/></svg>
+        <svg class="cta-leaf cta-leaf-2" aria-hidden="true"><use href="#i-seedling"/></svg>
+        <h2>Brighten your day with vibrant, fresh salads <em>from the garden</em>.</h2>
+        <div class="cta-actions">
+          <a class="btn btn-lime btn-lg" href="#menu">Explore Menu <svg class="ic"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-outline-light btn-lg" href="tel:+4565673423"><svg class="ic"><use href="#i-phone"/></svg> +456 567 3423</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-mark"><svg class="ic"><use href="#i-leaf"/></svg></span>
+          <span class="brand-word">Saladify</span>
+        </a>
+        <p>Fresh greens, honest food. Crafted every morning from organic produce grown by farms we know by name.</p>
+        <div class="socials">
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic"><use href="#i-instagram"/></svg></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ic"><use href="#i-facebook"/></svg></a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><svg class="ic"><use href="#i-tiktok"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="#menu">Menu</a>
+        <a href="#how">How It Works</a>
+        <a href="#farm">Our Farm</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#journal">Journal</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+4565673423"><svg class="ic"><use href="#i-phone"/></svg> +456 567 3423</a>
+        <a href="mailto:hello@saladify.com"><svg class="ic"><use href="#i-mail"/></svg> hello@saladify.com</a>
+        <span><svg class="ic"><use href="#i-pin"/></svg> 14 Greenway Lane, Portland</span>
+        <span><svg class="ic"><use href="#i-clock"/></svg> Mon–Sat, 8:00–20:00</span>
+      </div>
+      <div class="footer-col footer-news">
+        <h4>Stay fresh</h4>
+        <p>Seasonal recipes and early access to new bowls. One email a week, no spam.</p>
+        <form id="newsForm" novalidate>
+          <div class="news-field">
+            <input type="email" id="newsEmail" placeholder="you@example.com" aria-label="Email address" required />
+            <button class="btn btn-primary" type="submit" aria-label="Subscribe"><svg class="ic"><use href="#i-arrow"/></svg></button>
+          </div>
+          <p class="news-msg" id="newsMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Saladify. Tossed fresh daily.</p>
+      <p class="footer-tag"><svg class="ic"><use href="#i-leaf"/></svg> Grown with care, served with joy</p>
+    </div>
+  </footer>
+
+  <!-- ORDER DRAWER -->
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Your order" role="dialog">
+    <div class="drawer-head">
+      <h3><svg class="ic"><use href="#i-bag"/></svg> Your Order</h3>
+      <button class="icon-btn" id="drawerClose" type="button" aria-label="Close order panel"><svg class="ic"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-foot" id="drawerFoot"></div>
+  </aside>
+
+  <!-- ARTICLE MODAL -->
+  <div class="article-modal" id="articleModal" aria-hidden="true" role="dialog" aria-label="Article">
+    <div class="article-card">
+      <button class="icon-btn article-close" id="articleClose" type="button" aria-label="Close article"><svg class="ic"><use href="#i-x"/></svg></button>
+      <div class="article-scroll" id="articleContent"></div>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top"><svg class="ic ic-up"><use href="#i-arrow"/></svg></button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

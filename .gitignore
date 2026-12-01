@@ -1,5 +1,6 @@
 node_modules/
 .imagetools/
+.ref/
 vibe_images/
 *.log
 .DS_Store
